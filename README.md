@@ -1,89 +1,101 @@
 # Gaëtan Bègue
 
-### Software Developer · Backend & Systems · Game Development
+**Software Developer · Backend · Game Development · Responsible Digital**
 
-*I design, build and improve software systems — from backend architectures and development tools to interactive worlds and games.*
+Toulouse, France
 
 [Portfolio](https://portefolio-projet.onrender.com) · [LinkedIn](https://www.linkedin.com/in/gaetan-begue-693603105/) · [GitHub](https://github.com/Gaetan1303)
 
----
-
-## About me
-
-I'm a software developer based in Toulouse, France, interested in building reliable software, understanding complex systems and turning ideas into working products.
-
-My work spans several areas:
-
-- **Software Engineering** — application architecture, maintainable code and business logic.
-- **Backend & Distributed Systems** — APIs, asynchronous processing, real-time communication and data management.
-- **Automation & Applied AI** — development tools, generative workflows and production pipelines.
-- **Game Development** — gameplay systems, game architecture, world-building and creative tooling.
-
-I enjoy working across the entire development process: understanding a problem, designing a solution, implementing it, testing it and improving it.
-
-## Selected projects
-
-### Game Development
-
-**[Game-Unity](https://github.com/Gaetan1303/Game-Unity)**
-
-An independent Unity game project focused on gameplay systems, architecture and character production workflows.
-
-**Royaume Déchu — Les Cendres de Veyr**
-
-An original dark fantasy RPG developed with Godot. A project exploring gameplay loops, combat, progression, resource management and narrative systems.
-
-### Software & Tools
-
-**[Rokugan — Le Monde de L5R](https://github.com/Gaetan1303/Rokugan_le_monde_de_L5R)**
-
-A software project inspired by the Legend of the Five Rings universe.
-
-**Usine-Mimine / Character Factory**
-
-An asset-production tooling project combining software engineering, Blender and generative workflows to support character and 3D asset creation.
 
 
----
+## Profile
 
-## Technologies & Tools
+I'm a software developer interested in backend engineering, application architecture and game development.
 
-| Area | Technologies |
+I work on projects ranging from application logic and data management to real-time systems, automation and interactive experiences.
+
+I'm also committed to **responsible digital development**. I pay attention to software sustainability, resource consumption and the environmental impact of technical choices.
+
+## Projects
+
+### GemLink
+
+[Project website](https://gem-link.org/)
+
+GemLink is one of my projects in software development.
+
+It has undergone an assessment based on **Green Code principles and the French Responsible Digital framework (Numérique Responsable)**.
+
+This work reflects an important part of my approach to development: software should be designed with consideration for its environmental impact, not only its features.
+
+### Game-Unity
+
+[Repository](https://github.com/Gaetan1303/Game-Unity)
+
+An independent Unity game project.
+
+Work includes game systems, application logic and character production workflows.
+
+### Royaume Déchu — Les Cendres de Veyr
+
+An original dark fantasy RPG developed with Godot.
+
+The project focuses on interconnected gameplay systems: combat, progression, resources, factions and narrative choices.
+
+### Usine-Mimine / Character Factory
+
+A development toolchain for character and 3D asset production.
+
+The project brings together Go, Blender, ComfyUI and automation, with an emphasis on controlled and reproducible production workflows.
+
+### Rokugan — Le Monde de L5R
+
+[Repository](https://github.com/Gaetan1303/Rokugan_le_monde_de_L5R)
+
+A software project based on the world of *Legend of the Five Rings*.
+
+
+
+## Technical interests
+
+| Area | Technologies and subjects |
 |---|---|
 | Languages | Go, TypeScript, Java, Python |
-| Backend | Node.js, APIs, WebSockets, asynchronous processing |
+| Backend | Node.js, APIs, application architecture |
 | Frontend | Angular, React, Next.js, Vue |
 | Data | PostgreSQL, MongoDB, Redis |
-| Infrastructure | Docker, Linux, Git |
 | Real-time | WebSockets, SSE, Mercure |
-| AI & Creative Tools | ComfyUI, Blender |
-| Game Development | Unity, Godot |
+| Infrastructure | Linux, Docker, Git |
+| AI & automation | ComfyUI, generative workflows |
+| 3D & games | Blender, Unity, Godot |
 
-*Technologies are used according to project requirements rather than treated as an end in themselves.*
+## Responsible digital development
 
-## Engineering principles
+I consider environmental impact and sustainability to be part of software engineering.
 
-- **Understand before building.** A good implementation starts with a clear understanding of the problem.
-- **Business logic first.** Architecture should serve the product, not the other way around.
-- **Keep complexity justified.** Avoid unnecessary abstractions and oversized systems.
-- **Build for change.** Prefer maintainable, testable and evolvable solutions.
-- **Use AI as a tool.** Automation and generative AI should improve the workflow, not replace engineering judgment.
-- **Finish what matters.** A working, tested feature is more valuable than an impressive unfinished architecture.
+In practice, this means paying attention to:
 
-## Currently exploring
+- Resource and infrastructure consumption.
+- Unnecessary processing and complexity.
+- Application performance.
+- Maintainability and software lifespan.
+- Accessibility and usability.
 
-- Software architecture and maintainable systems.
-- Real-time applications and distributed processing.
-- AI-assisted creative and production workflows.
-- Character creation and 3D asset pipelines.
-- Game systems and interactive storytelling.
+I don't see Green Code as a separate feature or a final optimization step. It should influence technical decisions throughout a project's lifecycle.
 
----
+## What I value in software
 
-### Get in touch
+- Code that is understandable and maintainable.
+- Architecture that matches the actual needs of a project.
+- Clear separation of responsibilities.
+- Useful tests and reliable behaviour.
+- Technical choices made for a reason.
+- Software that considers its users and its environmental footprint.
 
-- Portfolio: https://portefolio-projet.onrender.com
-- LinkedIn: https://www.linkedin.com/in/gaetan-begue-693603105/
-- GitHub: https://github.com/Gaetan1303
 
-*Building systems, tools and worlds — one project at a time.*
+
+## Contact
+
+- [Portfolio](https://portefolio-projet.onrender.com)
+- [LinkedIn](https://www.linkedin.com/in/gaetan-begue-693603105/)
+- [GitHub](https://github.com/Gaetan1303)
