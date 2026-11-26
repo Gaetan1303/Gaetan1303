@@ -43,11 +43,6 @@ A software project inspired by the Legend of the Five Rings universe.
 
 An asset-production tooling project combining software engineering, Blender and generative workflows to support character and 3D asset creation.
 
-### Contributions
-
-**Mandragore / Barde**
-
-Contribution to a role-playing game platform, with work around real-time sessions, transcription and interactive game-master tools.
 
 ---
 
